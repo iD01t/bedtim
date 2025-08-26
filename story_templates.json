@@ -1,0 +1,141 @@
+{
+  "English": {
+    "default_name": "the child",
+    "default_age": "6",
+    "default_topic": "a gentle idea",
+    "title_label": "Bedtime Story",
+
+    "opening": [
+      "Once upon a time, {name}, age {age}, loved thinking about {topic}.",
+      "That night, {name}, a {age}-year-old dreamer, couldn't stop imagining {topic}.",
+      "In a moonlit room, {name}, age {age}, drifted into thoughts of {topic}.",
+      "Under a blanket of stars, {name}, a {age}-year-old, wondered about {topic}.",
+      "In the quiet of the evening, {name}, age {age}, pondered deeply about {topic}.",
+      "Before drifting off, {name}, at {age} years, let thoughts of {topic} dance in their head.",
+      "At twilight, {name}, a bright {age}-year-old, imagined countless stories about {topic}.",
+      "As the day turned to night, {name}, age {age}, was captivated by thoughts of {topic}.",
+      "While the wind whispered, {name}, a {age}-year-old, contemplated the magic of {topic}.",
+      "On a soft pillow, {name}, {age}, dreamed of {topic} adventures yet to come.",
+      "During the stillness of the night, {name}, at {age}, found excitement thinking about {topic}.",
+      "With eyes wide open, {name}, age {age}, let {topic} fill their imagination.",
+      "Under shimmering constellations, {name}, {age} years old, was curious about {topic}.",
+      "In the gentle dark, {name}, {age}, found comfort thinking about {topic}."
+    ],
+
+    "segments": [
+      "As {name} closed their eyes, a tiny light appeared by the bed, whispering stories of {topic}.",
+      "{name} followed a ribbon of starlight, {tone}, and discovered a secret about {topic} that only an open heart could hear.",
+      "An unexpected friend arrived, speaking softly about {topic} and sharing a gentle wisdom.",
+      "The world around {name} breathed slowly, and with each breath, {topic} felt kinder and clearer.",
+      "A guiding star led {name} somewhere {topic} glowed, revealing a small lesson for the heart.",
+      "Along the path of dreams, {name} encountered wonders of {topic} that sparkled like gems.",
+      "A friendly bird perched by {name}'s window, chirping songs about {topic} and smiling warmly.",
+      "{name} wandered through a garden of dreams where {topic} grew like radiant flowers.",
+      "Whispers of the wind told {name} that {topic} holds secrets only the brave can hear.",
+      "A mysterious river carried {name} gently, reflecting the beauty of {topic} in its ripples.",
+      "A playful fox trotted alongside, sharing stories of {topic} and teaching important truths.",
+      "{name} climbed a ladder of stars, {tone}, learning that {topic} lights up the universe.",
+      "A quiet forest glade revealed a hidden note about {topic}, left by a wise old tree.",
+      "Fireflies danced around {name}, spelling patterns of {topic} that sparked laughter.",
+      "The gentle waves of a moonlit lake whispered how {topic} helps hearts grow strong.",
+      "A snowy owl hovered above, guiding {name} through a realm where {topic} glowed brighter than gold.",
+      "A magical mirror showed {name} a future where {topic} guided them to kindness.",
+      "Soft raindrops sang a lullaby about {topic}, reminding {name} to stay hopeful and brave.",
+      "A friendly turtle told {name} that {topic} takes patience but brings great joy.",
+      "Clouds formed shapes of {topic}, inviting {name} to imagine endless possibilities.",
+      "A rainbow road appeared and {name} walked along, discovering how {topic} connects all things."
+    ],
+
+    "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+    "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+    "closing": [
+      "When {name} returned to their bed, everything felt simpler. {topic} became a soft memory to dream about.",
+      "Feeling safe, {name} let the night rock them to sleep. {topic} had become a quiet friend, watching until morning.",
+      "The moon smiled at {name}, and {topic} fell asleep too, so silence could gently mend heart and body.",
+      "Peacefully, {name} drifted back, holding {topic} as a gentle thought to dream about until morning.",
+      "Gently returning to bed, {name} smiled, knowing that {topic} would inspire sweet dreams.",
+      "{name} settled in, feeling calm as {topic} became a guiding light for tomorrow’s adventures.",
+      "As sleep came, {name} held onto {topic}, now an old friend who brings comfort and joy.",
+      "With a contented sigh, {name} let {topic} drift into dreams, eager to explore again another night.",
+      "Embracing the night, {name} let {topic} rest, trusting the morning would bring new stories."
+    ],
+
+    "tone_map": {
+      "Gentle": "very gently, like a warm breeze",
+      "Adventurous": "with courage and curiosity",
+      "Funny": "with small surprises and giggles",
+      "Magical": "in a world full of sparkling wonders",
+      "Soothing": "with deep comfort and calm"
+    }
+  },
+
+  "Français": {
+    "default_name": "le enfant",
+    "default_age": "6",
+    "default_topic": "une douce idée",
+    "title_label": "Histoire du soir",
+
+    "opening": [
+      "Il était une fois, {name}, {age} ans, qui adorait penser à {topic}.",
+      "Ce soir-là, {name}, âgé(e) de {age} ans, ne cessait d'imaginer {topic}.",
+      "Dans une petite chambre baignée de lune, {name}, {age} ans, rêvait à {topic}.",
+      "Sous un ciel étoilé, {name}, {age} ans, se demandait à propos de {topic}.",
+      "Dans le calme du soir, {name}, âgé de {age} ans, réfléchissait profondément à {topic}.",
+      "Avant de s'endormir, {name}, {age} ans, laissait des pensées de {topic} danser dans sa tête.",
+      "Au crépuscule, {name}, un jeune rêveur de {age} ans, imaginait d'innombrables histoires de {topic}.",
+      "Alors que le jour se changeait en nuit, {name}, âgé de {age} ans, était captivé par {topic}.",
+      "Tandis que le vent soufflait doucement, {name}, {age} ans, contemplait la magie de {topic}.",
+      "Sur un coussin moelleux, {name}, {age}, rêvait d'aventures de {topic} à venir.",
+      "Dans le silence de la nuit, {name}, {age}, trouvait de l'excitation en pensant à {topic}.",
+      "Les yeux grands ouverts, {name}, {age} ans, laissait {topic} remplir son imagination.",
+      "Sous les constellations scintillantes, {name}, {age} ans, se posait des questions sur {topic}.",
+      "Dans la douce obscurité, {name}, {age}, trouvait du réconfort à penser à {topic}."
+    ],
+
+    "segments": [
+      "Alors que {name} fermait les yeux, une petite lueur apparut près du lit. Elle murmurait des histoires de {topic}.",
+      "{name} suivit un sentier de lumière, {tone}, et découvrit un secret sur {topic} que seul un cœur ouvert pouvait entendre.",
+      "Un ami inattendu se présenta, parlant doucement de {topic} et partageant une sagesse ancienne.",
+      "Le monde autour de {name} respirait lentement, et chaque inspiration rendait {topic} plus clair et plus bienveillant.",
+      "Une étoile guida {name} vers un endroit où {topic} brillait de mille feux, révélant une petite leçon du cœur.",
+      "Au fil des rêves, {name} rencontra des merveilles de {topic} qui scintillaient comme des pierres précieuses.",
+      "Un oiseau amical se percha près de la fenêtre de {name}, chantant des chansons sur {topic} et souriant chaleureusement.",
+      "{name} traversa un jardin de rêves où {topic} poussait comme des fleurs radieuses.",
+      "Les chuchotements du vent racontaient à {name} que {topic} contient des secrets que seuls les courageux peuvent entendre.",
+      "Une rivière mystérieuse porta {name} doucement, reflétant la beauté de {topic} dans ses ondulations.",
+      "Un renard espiègle trottait à ses côtés, partageant des histoires de {topic} et enseignant des vérités importantes.",
+      "{name} grimpa une échelle de stars, {tone}, apprenant que {topic} illumine l'univers.",
+      "Une clairière paisible révéla une note cachée sur {topic}, laissée par un vieil arbre sage.",
+      "Les lucioles dansaient autour de {name}, dessinant des motifs de {topic} qui éveillaient des éclats de rire.",
+      "Les vagues d'un lac au clair de lune murmuraient comment {topic} aide les cœurs à grandir.",
+      "Un hibou des neiges planait au-dessus, guidant {name} à travers un royaume où {topic} brillait plus que l'or.",
+      "Un miroir magique montra à {name} un avenir où {topic} le guidait vers la bonté.",
+      "Des gouttes de pluie douces chantaient une berceuse sur {topic}, rappelant à {name} de rester plein d'espoir et de courage.",
+      "Une tortue amicale confia à {name} que {topic} nécessite de la patience mais apporte une grande joie.",
+      "Des nuages formaient des formes de {topic}, invitant {name} à imaginer des possibilités infinies.",
+      "Une route arc-en-ciel apparut et {name} y marcha, découvrant comment {topic} relie toutes choses."
+    ],
+
+    "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+    "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+    "closing": [
+      "Quand {name} revint dans son lit, tout paraissait plus simple. {topic} devenait un doux souvenir pour faire de beaux rêves.",
+      "Rassuré(e), {name} se laissa bercer par la nuit. {topic} était devenu un ami tranquille, prêt à veiller jusqu'au matin.",
+      "La lune sourit à {name}, et {topic} s'endormit aussi, pour que le silence soigne le cœur et le corps.",
+      "Paisiblement, {name} revint, gardant {topic} comme une douce pensée pour rêver jusqu'au matin.",
+      "Doucement, {name} regagna son lit, le cœur paisible sachant que {topic} inspirerait de doux rêves.",
+      "{name} se blottit, calme, car {topic} devenait une lumière qui guiderait ses aventures de demain.",
+      "Alors que le sommeil venait, {name} gardait {topic}, désormais un ami qui apporte confort et joie.",
+      "Dans un soupir content, {name} laissa {topic} se dissiper dans ses rêves, impatient d'explorer à nouveau une autre nuit.",
+      "En embrassant la nuit, {name} laissa {topic} se reposer, confiant que le matin apporterait de nouvelles histoires."
+    ],
+
+    "tone_map": {
+      "Doux": "tout doucement, comme une brise tiède",
+      "Aventurier": "avec courage et curiosité",
+      "Drôle": "en riant de petites surprises",
+      "Magique": "dans un monde scintillant de surprises",
+      "Apaisant": "avec un calme profond et rassurant"
+    }
+  }
+}

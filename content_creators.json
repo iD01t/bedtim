@@ -1,0 +1,1656 @@
+{
+  "English": [
+    {
+      "name": "Space Adventure",
+      "opening": [
+        "In the vast cosmos, {name}, age {age}, imagined {topic} among the stars.",
+        "High above the clouds, {name}, {age}, dreamed of {topic} while flying through space.",
+        "With a twinkling starlight, {name}, {age}-years-old, drifted into thoughts of {topic} and galaxies."
+      ],
+      "segments": [
+        "{name} boarded a rocket ship, {tone}, and blasted off toward {topic} with a gleaming heart.",
+        "Along the Milky Way, {name} met an alien friend who whispered about {topic} and cosmic secrets.",
+        "A comet tail lit the path as {name}, {tone}, discovered a lesson about {topic} among the stars.",
+        "Every planet breathed slowly, and with each orbit, {topic} seemed closer and kinder to {name}.",
+        "A cluster of shooting stars guided {name} to where {topic} shimmered, revealing a small lesson."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a spaceship; {topic} became a soft constellation to dream on.",
+        "Feeling safe, {name} let the universe rock them to sleep. {topic} turned into a quiet starry friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the silence mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Underwater Exploration",
+      "opening": [
+        "Beneath the waves, {name}, age {age}, imagined {topic} among shimmering fish.",
+        "Deep in the ocean, {name}, {age}, dreamed of {topic} while swimming with coral reefs.",
+        "With gentle bubbles, {name}, {age}-years-old, drifted into thoughts of {topic} and the sea."
+      ],
+      "segments": [
+        "{name} donned a diving suit, {tone}, and glided toward {topic} through schools of fish.",
+        "Along the colorful reef, {name} met a friendly dolphin who whispered about {topic} and sea secrets.",
+        "A stream of bubbles lit the path as {name}, {tone}, discovered a lesson about {topic} beneath the waves.",
+        "Every shell breathed slowly, and with each tide, {topic} seemed closer and kinder to {name}.",
+        "A gleaming pearl guided {name} to where {topic} shimmered, revealing a small lesson in the deep."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a boat; {topic} became a soft wave to dream on.",
+        "Feeling safe, {name} let the ocean rock them to sleep. {topic} turned into a quiet watery friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the tide mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Jungle Safari",
+      "opening": [
+        "Deep in the jungle, {name}, age {age}, imagined {topic} among tall trees and vines.",
+        "In the lush canopy, {name}, {age}, dreamed of {topic} while listening to parrots.",
+        "With warm breezes, {name}, {age}-years-old, drifted into thoughts of {topic} and jungle paths."
+      ],
+      "segments": [
+        "{name} rode a gentle elephant, {tone}, and wandered toward {topic} under leafy branches.",
+        "Along a winding trail, {name} met a wise monkey who whispered about {topic} and jungle secrets.",
+        "A waterfall sprayed the path as {name}, {tone}, discovered a lesson about {topic} among the vines.",
+        "Every tree breathed slowly, and with each rustle, {topic} seemed closer and kinder to {name}.",
+        "A line of fireflies guided {name} to where {topic} glowed, revealing a small lesson in the wild."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a hut; {topic} became a soft rustle to dream on.",
+        "Feeling safe, {name} let the jungle rock them to sleep. {topic} turned into a quiet leafy friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the breeze mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Magical Forest",
+      "opening": [
+        "In a magical forest, {name}, age {age}, imagined {topic} among whispering trees.",
+        "Under twinkling lights, {name}, {age}, dreamed of {topic} while walking with fairies.",
+        "With sparkling dew, {name}, {age}-years-old, drifted into thoughts of {topic} and magic woods."
+      ],
+      "segments": [
+        "{name} followed a glowing path, {tone}, and wandered toward {topic} among enchanted mushrooms.",
+        "Along a shimmering stream, {name} met a gentle fairy who whispered about {topic} and forest secrets.",
+        "A rainbow mist lit the path as {name}, {tone}, discovered a lesson about {topic} under the branches.",
+        "Every leaf breathed slowly, and with each twinkle, {topic} seemed closer and kinder to {name}.",
+        "A circle of fireflies guided {name} to where {topic} glimmered, revealing a small lesson of wonder."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a forest glade; {topic} became a soft sparkle to dream on.",
+        "Feeling safe, {name} let the forest rock them to sleep. {topic} turned into a quiet magical friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the stars mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Princess Kingdom",
+      "opening": [
+        "In a faraway kingdom, {name}, age {age}, imagined {topic} inside castle walls.",
+        "Under shimmering banners, {name}, {age}, dreamed of {topic} while watching knights parade.",
+        "With royal gardens, {name}, {age}-years-old, drifted into thoughts of {topic} and palaces."
+      ],
+      "segments": [
+        "{name} wandered through a grand hall, {tone}, and walked toward {topic} under chandeliers.",
+        "Along a polished courtyard, {name} met a kind princess who whispered about {topic} and royal secrets.",
+        "A red carpet lit the path as {name}, {tone}, discovered a lesson about {topic} in the castle's heart.",
+        "Every torch breathed slowly, and with each glow, {topic} seemed closer and kinder to {name}.",
+        "A trail of rose petals guided {name} to where {topic} shimmered, revealing a small lesson of nobility."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a throne; {topic} became a soft crown to dream on.",
+        "Feeling safe, {name} let the castle rock them to sleep. {topic} turned into a quiet regal friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the crown mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Robot's Dream",
+      "opening": [
+        "Inside a whirring workshop, {name}, age {age}, imagined {topic} among circuits and gears.",
+        "Under blinking lights, {name}, {age}, dreamed of {topic} while listening to metallic hums.",
+        "With glowing screens, {name}, {age}-years-old, drifted into thoughts of {topic} and friendly robots."
+      ],
+      "segments": [
+        "{name} tightened a bolt on a robot, {tone}, and followed {topic} through lines of code and sparks.",
+        "Along a row of gadgets, {name} met a playful android who whispered about {topic} and mechanical secrets.",
+        "A humming motor lit the path as {name}, {tone}, discovered a lesson about {topic} among the gears.",
+        "Every machine breathed slowly, and with each beep, {topic} seemed closer and kinder to {name}.",
+        "A blinking circuit guided {name} to where {topic} glowed, revealing a small lesson among the wires."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a control panel; {topic} became a soft spark to dream on.",
+        "Feeling safe, {name} let the workshop rock them to sleep. {topic} turned into a quiet robotic friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the gentle hum mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Pirate Voyage",
+      "opening": [
+        "On a creaking ship, {name}, age {age}, imagined {topic} across the open sea.",
+        "Under billowing sails, {name}, {age}, dreamed of {topic} while feeling the ocean breeze.",
+        "With a salty mist, {name}, {age}-years-old, drifted into thoughts of {topic} and treasure maps."
+      ],
+      "segments": [
+        "{name} climbed the mast, {tone}, and searched for {topic} through waves and gulls.",
+        "Along a wooden deck, {name} met a cheerful pirate who whispered about {topic} and hidden secrets.",
+        "A sparkling wave lit the path as {name}, {tone}, discovered a lesson about {topic} among the tides.",
+        "Every barrel breathed slowly, and with each crest, {topic} seemed closer and kinder to {name}.",
+        "A flicker of lanterns guided {name} to where {topic} glimmered, revealing a small lesson on the voyage."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a cabin; {topic} became a soft wave to dream on.",
+        "Feeling safe, {name} let the ship rock them to sleep. {topic} turned into a quiet seaworthy friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the tide mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Dinosaur Land",
+      "opening": [
+        "In a prehistoric valley, {name}, age {age}, imagined {topic} among roaring dinosaurs.",
+        "Under a volcano's shadow, {name}, {age}, dreamed of {topic} while watching giant creatures.",
+        "With ancient ferns, {name}, {age}-years-old, drifted into thoughts of {topic} and fossil lands."
+      ],
+      "segments": [
+        "{name} rode on a gentle triceratops, {tone}, and sought {topic} through misty swamps.",
+        "Along a rocky ridge, {name} met a friendly velociraptor who whispered about {topic} and dino secrets.",
+        "A meteor streak lit the path as {name}, {tone}, discovered a lesson about {topic} among the footprints.",
+        "Every fern breathed slowly, and with each roar, {topic} seemed closer and kinder to {name}.",
+        "A line of glowing lava guided {name} to where {topic} shimmered, revealing a small lesson of ages."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a cave; {topic} became a soft echo to dream on.",
+        "Feeling safe, {name} let the ancient world rock them to sleep. {topic} turned into a quiet fossil friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the earth mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Fairy Garden",
+      "opening": [
+        "In a blooming garden, {name}, age {age}, imagined {topic} among fluttering fairies.",
+        "Under petals and vines, {name}, {age}, dreamed of {topic} while watching butterflies.",
+        "With sweet scents, {name}, {age}-years-old, drifted into thoughts of {topic} and tiny wings."
+      ],
+      "segments": [
+        "{name} tiptoed along a flower path, {tone}, and reached for {topic} beneath dew‑tipped petals.",
+        "Along a mossy stone, {name} met a sparkling fairy who whispered about {topic} and garden secrets.",
+        "A rainbow droplet lit the path as {name}, {tone}, discovered a lesson about {topic} among the blossoms.",
+        "Every blossom breathed slowly, and with each breeze, {topic} seemed closer and kinder to {name}.",
+        "A trail of ladybugs guided {name} to where {topic} shone, revealing a small lesson of grace."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a flower patch; {topic} became a soft scent to dream on.",
+        "Feeling safe, {name} let the garden rock them to sleep. {topic} turned into a quiet fairy friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the petals mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Winter Wonderland",
+      "opening": [
+        "In a snowy wonderland, {name}, age {age}, imagined {topic} among falling snowflakes.",
+        "Under frosty skies, {name}, {age}, dreamed of {topic} while making snow angels.",
+        "With crisp air, {name}, {age}-years-old, drifted into thoughts of {topic} and winter magic."
+      ],
+      "segments": [
+        "{name} slid down an icy hill, {tone}, and rushed toward {topic} through shimmering drifts.",
+        "Along a sparkling pond, {name} met a friendly snowman who whispered about {topic} and icy secrets.",
+        "A twinkle of frost lit the path as {name}, {tone}, discovered a lesson about {topic} among the snow.",
+        "Every snowflake breathed slowly, and with each flurry, {topic} seemed closer and kinder to {name}.",
+        "A glittering icicle guided {name} to where {topic} glistened, revealing a small lesson in the cold."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a warm cabin; {topic} became a soft flake to dream on.",
+        "Feeling safe, {name} let the winter rock them to sleep. {topic} turned into a quiet snowy friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the frost mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Desert Journey",
+      "opening": [
+        "Across a golden desert, {name}, age {age}, imagined {topic} among dunes and mirages.",
+        "Under scorching suns, {name}, {age}, dreamed of {topic} while walking with camels.",
+        "With warm winds, {name}, {age}-years-old, drifted into thoughts of {topic} and endless sands."
+      ],
+      "segments": [
+        "{name} rode a calm camel, {tone}, and trekked toward {topic} through waves of sand.",
+        "Along a silent dune, {name} met a desert fox who whispered about {topic} and sandy secrets.",
+        "A shimmer of heat lit the path as {name}, {tone}, discovered a lesson about {topic} among the dunes.",
+        "Every grain breathed slowly, and with each gust, {topic} seemed closer and kinder to {name}.",
+        "An oasis glimmer guided {name} to where {topic} rippled, revealing a small lesson under the sun."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a tent; {topic} became a soft dune to dream on.",
+        "Feeling safe, {name} let the desert rock them to sleep. {topic} turned into a quiet sandy friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the oasis mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Mountain Quest",
+      "opening": [
+        "Among towering mountains, {name}, age {age}, imagined {topic} on rocky peaks.",
+        "Under crisp skies, {name}, {age}, dreamed of {topic} while climbing steep trails.",
+        "With cool breezes, {name}, {age}-years-old, drifted into thoughts of {topic} and high summits."
+      ],
+      "segments": [
+        "{name} hiked up a mountain path, {tone}, and searched for {topic} among clouds and cliffs.",
+        "Along a narrow ridge, {name} met a mountain goat who whispered about {topic} and alpine secrets.",
+        "A glint of snow lit the path as {name}, {tone}, discovered a lesson about {topic} near the summit.",
+        "Every rock breathed slowly, and with each step, {topic} seemed closer and kinder to {name}.",
+        "A shining peak guided {name} to where {topic} sparkled, revealing a small lesson atop the world."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a cozy lodge; {topic} became a soft echo to dream on.",
+        "Feeling safe, {name} let the mountain rock them to sleep. {topic} turned into a quiet peak friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the wind mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Time Travel",
+      "opening": [
+        "Through a swirling portal, {name}, age {age}, imagined {topic} in different eras.",
+        "Under ticking clocks, {name}, {age}, dreamed of {topic} while watching the hands move.",
+        "With humming gears, {name}, {age}-years-old, drifted into thoughts of {topic} and time machines."
+      ],
+      "segments": [
+        "{name} stepped into a time machine, {tone}, and journeyed toward {topic} across ages.",
+        "Along a timeline path, {name} met a wise historian who whispered about {topic} and time secrets.",
+        "A flash of light lit the path as {name}, {tone}, discovered a lesson about {topic} across centuries.",
+        "Every tick breathed slowly, and with each turn, {topic} seemed closer and kinder to {name}.",
+        "A spiral of numbers guided {name} to where {topic} sparkled, revealing a small lesson through time."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a time capsule; {topic} became a soft moment to dream on.",
+        "Feeling safe, {name} let the clock rock them to sleep. {topic} turned into a quiet timeless friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the moments mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Underworld Odyssey",
+      "opening": [
+        "In a hidden cavern, {name}, age {age}, imagined {topic} among glistening crystals.",
+        "Under earth's crust, {name}, {age}, dreamed of {topic} while listening to echoes.",
+        "With lantern light, {name}, {age}-years-old, drifted into thoughts of {topic} and underground wonders."
+      ],
+      "segments": [
+        "{name} descended a spiral staircase, {tone}, and searched for {topic} through tunnels and caves.",
+        "Along a glowing cavern, {name} met a gentle mole who whispered about {topic} and underground secrets.",
+        "A sparkle of crystal lit the path as {name}, {tone}, discovered a lesson about {topic} below the surface.",
+        "Every stalactite breathed slowly, and with each drip, {topic} seemed closer and kinder to {name}.",
+        "A beam of sunlight guided {name} to where {topic} glowed, revealing a small lesson beneath the ground."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a cave entrance; {topic} became a soft echo to dream on.",
+        "Feeling safe, {name} let the earth rock them to sleep. {topic} turned into a quiet cavern friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the minerals mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Beach Holiday",
+      "opening": [
+        "On a sandy beach, {name}, age {age}, imagined {topic} under the warm sun.",
+        "Beside rolling waves, {name}, {age}, dreamed of {topic} while building sandcastles.",
+        "With salty breezes, {name}, {age}-years-old, drifted into thoughts of {topic} and seashells."
+      ],
+      "segments": [
+        "{name} splashed in the surf, {tone}, and looked for {topic} among the shells.",
+        "Along a sunlit shore, {name} met a friendly crab who whispered about {topic} and beach secrets.",
+        "A glint of sunlight lit the path as {name}, {tone}, discovered a lesson about {topic} among the dunes.",
+        "Every wave breathed slowly, and with each tide, {topic} seemed closer and kinder to {name}.",
+        "A trail of starfish guided {name} to where {topic} sparkled, revealing a small lesson by the sea."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a hammock; {topic} became a soft wave to dream on.",
+        "Feeling safe, {name} let the ocean rock them to sleep. {topic} turned into a quiet sandy friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the tide mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Circus Fun",
+      "opening": [
+        "Under the big top, {name}, age {age}, imagined {topic} among the circus acts.",
+        "Around colorful tents, {name}, {age}, dreamed of {topic} while watching acrobats soar.",
+        "With popcorn scent, {name}, {age}-years-old, drifted into thoughts of {topic} and clown smiles."
+      ],
+      "segments": [
+        "{name} balanced on a tightrope, {tone}, and reached for {topic} above the cheering crowd.",
+        "Along a ring of lights, {name} met a laughing clown who whispered about {topic} and circus secrets.",
+        "A burst of confetti lit the path as {name}, {tone}, discovered a lesson about {topic} among the acts.",
+        "Every drumroll breathed slowly, and with each beat, {topic} seemed closer and kinder to {name}.",
+        "A parade of elephants guided {name} to where {topic} glimmered, revealing a small lesson under the tent."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a circus wagon; {topic} became a soft tune to dream on.",
+        "Feeling safe, {name} let the circus rock them to sleep. {topic} turned into a quiet playful friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the laughter mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Farm Friends",
+      "opening": [
+        "On a sunny farm, {name}, age {age}, imagined {topic} among barns and fields.",
+        "Among golden hay, {name}, {age}, dreamed of {topic} while listening to roosters crow.",
+        "With earthy smells, {name}, {age}-years-old, drifted into thoughts of {topic} and farm animals."
+      ],
+      "segments": [
+        "{name} rode on a tractor, {tone}, and searched for {topic} across the fields.",
+        "Along a wooden fence, {name} met a friendly goat who whispered about {topic} and farm secrets.",
+        "A beam of sunshine lit the path as {name}, {tone}, discovered a lesson about {topic} among the crops.",
+        "Every barn breathed slowly, and with each moo, {topic} seemed closer and kinder to {name}.",
+        "A row of sunflowers guided {name} to where {topic} glowed, revealing a small lesson in the meadow."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a hayloft; {topic} became a soft bale to dream on.",
+        "Feeling safe, {name} let the farm rock them to sleep. {topic} turned into a quiet barnyard friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the fields mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Zoo Trip",
+      "opening": [
+        "At a bustling zoo, {name}, age {age}, imagined {topic} among roaring animals.",
+        "By the enclosures, {name}, {age}, dreamed of {topic} while watching zebras and lions.",
+        "With excited chatter, {name}, {age}-years-old, drifted into thoughts of {topic} and zoo tours."
+      ],
+      "segments": [
+        "{name} fed a giraffe, {tone}, and walked toward {topic} along paths lined with cages.",
+        "Along a penguin pool, {name} met a cheerful zookeeper who whispered about {topic} and zoo secrets.",
+        "A roar of a lion lit the path as {name}, {tone}, discovered a lesson about {topic} among the exhibits.",
+        "Every cage breathed slowly, and with each call, {topic} seemed closer and kinder to {name}.",
+        "A trail of footprints guided {name} to where {topic} sparkled, revealing a small lesson in the park."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a safari jeep; {topic} became a soft roar to dream on.",
+        "Feeling safe, {name} let the zoo rock them to sleep. {topic} turned into a quiet animal friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the chirps mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Mystery Island",
+      "opening": [
+        "On a hidden island, {name}, age {age}, imagined {topic} among palm trees and caves.",
+        "Under a tropical sun, {name}, {age}, dreamed of {topic} while sailing around the bay.",
+        "With gentle waves, {name}, {age}-years-old, drifted into thoughts of {topic} and secret coves."
+      ],
+      "segments": [
+        "{name} followed a treasure map, {tone}, and searched for {topic} on sandy trails.",
+        "Along a shady grove, {name} met a talking parrot who whispered about {topic} and island secrets.",
+        "A glitter of sand lit the path as {name}, {tone}, discovered a lesson about {topic} among the rocks.",
+        "Every coconut tree breathed slowly, and with each breeze, {topic} seemed closer and kinder to {name}.",
+        "A shimmer of lagoon water guided {name} to where {topic} glowed, revealing a small lesson by the shore."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a hammock; {topic} became a soft treasure to dream on.",
+        "Feeling safe, {name} let the island rock them to sleep. {topic} turned into a quiet tropical friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the waves mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Rainbow City",
+      "opening": [
+        "In a vibrant city, {name}, age {age}, imagined {topic} under arches of rainbows.",
+        "Along colorful streets, {name}, {age}, dreamed of {topic} while watching lights flash.",
+        "With shining puddles, {name}, {age}-years-old, drifted into thoughts of {topic} and busy roads."
+      ],
+      "segments": [
+        "{name} hopped across crosswalks, {tone}, and searched for {topic} among glowing signs.",
+        "Along a bustling market, {name} met a street artist who whispered about {topic} and city secrets.",
+        "A neon light lit the path as {name}, {tone}, discovered a lesson about {topic} among the buildings.",
+        "Every car breathed slowly, and with each honk, {topic} seemed closer and kinder to {name}.",
+        "A row of streetlamps guided {name} to where {topic} shone, revealing a small lesson in the hustle."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a city bench; {topic} became a soft light to dream on.",
+        "Feeling safe, {name} let the city rock them to sleep. {topic} turned into a quiet urban friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the lights mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Superhero Rescue",
+      "opening": [
+        "In a city of heroes, {name}, age {age}, imagined {topic} while capes fluttered.",
+        "Under towering skyscrapers, {name}, {age}, dreamed of {topic} alongside brave superheroes.",
+        "With sirens wailing, {name}, {age}-years-old, drifted into thoughts of {topic} and rescues."
+      ],
+      "segments": [
+        "{name} put on a cape, {tone}, and flew toward {topic} across rooftops.",
+        "Along a bustling avenue, {name} met a masked hero who whispered about {topic} and rescue secrets.",
+        "A flash of lightning lit the path as {name}, {tone}, discovered a lesson about {topic} amid the action.",
+        "Every signal breathed slowly, and with each call, {topic} seemed closer and kinder to {name}.",
+        "A beam of light guided {name} to where {topic} shined, revealing a small lesson in bravery."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a safehouse; {topic} became a soft mission to dream on.",
+        "Feeling safe, {name} let the heroes rock them to sleep. {topic} turned into a quiet powerful friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the sirens mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Hawaiian Vacation",
+      "opening": [
+        "On a tropical island, {name}, age {age}, imagined {topic} among swaying palms.",
+        "Under a volcano's gaze, {name}, {age}, dreamed of {topic} while playing ukuleles.",
+        "With floral leis, {name}, {age}-years-old, drifted into thoughts of {topic} and luaus."
+      ],
+      "segments": [
+        "{name} danced a hula, {tone}, and searched for {topic} along sandy beaches.",
+        "Along a lava rock, {name} met a friendly gecko who whispered about {topic} and island secrets.",
+        "A glow of sunset lit the path as {name}, {tone}, discovered a lesson about {topic} beneath the waves.",
+        "Every palm breathed slowly, and with each breeze, {topic} seemed closer and kinder to {name}.",
+        "A string of tiki torches guided {name} to where {topic} shimmered, revealing a small lesson by the fire."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a hammock; {topic} became a soft flower to dream on.",
+        "Feeling safe, {name} let the island rock them to sleep. {topic} turned into a quiet paradise friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the waves mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Outer Space Show",
+      "opening": [
+        "At a cosmic carnival, {name}, age {age}, imagined {topic} among stardust displays.",
+        "Under a meteor shower, {name}, {age}, dreamed of {topic} while watching celestial dancers.",
+        "With swirling galaxies, {name}, {age}-years-old, drifted into thoughts of {topic} and cosmic shows."
+      ],
+      "segments": [
+        "{name} spun in zero gravity, {tone}, and reached for {topic} under neon constellations.",
+        "Along a ringed planet, {name} met a cosmic clown who whispered about {topic} and starry secrets.",
+        "A beam of nebula light lit the path as {name}, {tone}, discovered a lesson about {topic} among the comets.",
+        "Every asteroid breathed slowly, and with each spin, {topic} seemed closer and kinder to {name}.",
+        "A spiral of galaxies guided {name} to where {topic} glowed, revealing a small lesson in the cosmos."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a rocket seat; {topic} became a soft constellation to dream on.",
+        "Feeling safe, {name} let the cosmos rock them to sleep. {topic} turned into a quiet astral friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the stars mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Secret Garden",
+      "opening": [
+        "Behind a hidden gate, {name}, age {age}, imagined {topic} among winding paths.",
+        "Under ivy archways, {name}, {age}, dreamed of {topic} while listening to birds sing.",
+        "With rustling leaves, {name}, {age}-years-old, drifted into thoughts of {topic} and blooming flowers."
+      ],
+      "segments": [
+        "{name} unlocked an old door, {tone}, and followed {topic} down a path covered with moss.",
+        "Along a hidden pond, {name} met a curious robin who whispered about {topic} and garden secrets.",
+        "A flash of sunlight lit the path as {name}, {tone}, discovered a lesson about {topic} among the hedges.",
+        "Every stone breathed slowly, and with each step, {topic} seemed closer and kinder to {name}.",
+        "A swirl of butterflies guided {name} to where {topic} shined, revealing a small lesson behind the gate."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a secret nook; {topic} became a soft bloom to dream on.",
+        "Feeling safe, {name} let the garden rock them to sleep. {topic} turned into a quiet hidden friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the petals mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    },
+    {
+      "name": "Treasure Hunt",
+      "opening": [
+        "Across a map of mysteries, {name}, age {age}, imagined {topic} marked with an X.",
+        "Under a sky of secrets, {name}, {age}, dreamed of {topic} while reading clues.",
+        "With a compass in hand, {name}, {age}-years-old, drifted into thoughts of {topic} and hidden chests."
+      ],
+      "segments": [
+        "{name} dug into the sand, {tone}, and searched for {topic} following the dotted line.",
+        "Along a palm‑lined path, {name} met a clever parrot who whispered about {topic} and treasure secrets.",
+        "A glimmer of gold lit the path as {name}, {tone}, discovered a lesson about {topic} under the map.",
+        "Every step breathed slowly, and with each clue, {topic} seemed closer and kinder to {name}.",
+        "A sparkle from the horizon guided {name} to where {topic} shone, revealing a small lesson in adventure."
+      ],
+      "closing": [
+        "Back home, {name}'s bed felt like a treasure chest; {topic} became a soft gem to dream on.",
+        "Feeling safe, {name} let the journey rock them to sleep. {topic} turned into a quiet adventurous friend.",
+        "The moon smiled at {name}, and {topic} fell asleep too, letting the clues mend heart and mind."
+      ],
+      "breathing": "Breathe in through the nose for 3, hold for 2, breathe out slowly for 4. Repeat softly three times.",
+      "moral": "Moral: Even big ideas feel light when we breathe calmly and listen to our heart.",
+      "tone_map": {
+        "Gentle": "very gently, like a warm breeze",
+        "Adventurous": "with courage and curiosity",
+        "Funny": "with small surprises and giggles",
+        "Magical": "in a world full of sparkling wonders",
+        "Soothing": "with deep comfort and calm"
+      },
+      "title_label": "Bedtime Story",
+      "default_name": "the child",
+      "default_age": "6",
+      "default_topic": "a gentle idea"
+    }
+  ],
+  "Français": [
+    {
+      "name": "Aventure spatiale",
+      "opening": [
+        "Dans le vaste cosmos, {name}, âgé de {age} ans, imaginait {topic} parmi les étoiles.",
+        "Au-dessus des nuages, {name}, {age} ans, rêvait de {topic} en traversant l'espace.",
+        "À la lueur des étoiles, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de galaxies."
+      ],
+      "segments": [
+        "{name} monta à bord d'une fusée, {tone}, et décolla vers {topic} avec un cœur scintillant.",
+        "Le long de la Voie lactée, {name} rencontra un ami extraterrestre qui lui chuchota des secrets sur {topic}.",
+        "La traînée d'une comète éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les étoiles.",
+        "Chaque planète respirait lentement et, à chaque orbite, {topic} semblait plus proche et plus doux pour {name}.",
+        "Un essaim d'étoiles filantes guida {name} vers l'endroit où {topic} scintillait, révélant une petite leçon."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un vaisseau; {topic} devint une douce constellation à rêver.",
+        "Se sentant en sécurité, {name} laissa l'univers le bercer jusqu'au sommeil. {topic} s'était transformé en un ami étoilé.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant le silence réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Exploration sous-marine",
+      "opening": [
+        "Sous les vagues, {name}, âgé de {age} ans, imaginait {topic} parmi les poissons scintillants.",
+        "Au fond de l'océan, {name}, {age} ans, rêvait de {topic} en nageant près des récifs de corail.",
+        "Avec des bulles délicates, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de la mer."
+      ],
+      "segments": [
+        "{name} enfila une combinaison de plongée, {tone}, et glissa vers {topic} à travers des bancs de poissons.",
+        "Le long du récif coloré, {name} rencontra un dauphin amical qui lui murmura des secrets sur {topic}.",
+        "Un jet de bulles éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} sous les vagues.",
+        "Chaque coquillage respirait lentement et, à chaque marée, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une perle brillante guida {name} vers l'endroit où {topic} scintillait, révélant une petite leçon dans les profondeurs."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un bateau; {topic} devint une douce vague à rêver.",
+        "Se sentant en sécurité, {name} laissa l'océan le bercer jusqu'au sommeil. {topic} s'était transformé en un ami aquatique.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant la marée réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Safari dans la jungle",
+      "opening": [
+        "Au cœur de la jungle, {name}, âgé de {age} ans, imaginait {topic} parmi les arbres et les lianes.",
+        "Sous la canopée luxuriante, {name}, {age} ans, rêvait de {topic} en écoutant les perroquets.",
+        "Avec des brises chaudes, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de chemins dans la jungle."
+      ],
+      "segments": [
+        "{name} monta sur un éléphant paisible, {tone}, et se dirigea vers {topic} sous les branches feuillues.",
+        "Le long d'un sentier sinueux, {name} rencontra un singe sage qui lui chuchota des secrets sur {topic}.",
+        "Une cascade éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les lianes.",
+        "Chaque arbre respirait lentement et, à chaque bruissement, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une ligne de lucioles guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon dans la nature."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à une cabane; {topic} devint un doux bruissement à rêver.",
+        "Se sentant en sécurité, {name} laissa la jungle le bercer jusqu'au sommeil. {topic} s'était transformé en un ami feuillu.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant la brise réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Forêt magique",
+      "opening": [
+        "Dans une forêt magique, {name}, âgé de {age} ans, imaginait {topic} parmi des arbres chuchotants.",
+        "Sous des lumières scintillantes, {name}, {age} ans, rêvait de {topic} en marchant avec des fées.",
+        "Avec la rosée brillante, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de bois enchantés."
+      ],
+      "segments": [
+        "{name} suivit un chemin lumineux, {tone}, et se dirigea vers {topic} parmi des champignons enchantés.",
+        "Le long d'un ruisseau étincelant, {name} rencontra une fée douce qui lui murmura des secrets sur {topic}.",
+        "Une brume arc-en-ciel éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} sous les branches.",
+        "Chaque feuille respirait lentement et, à chaque scintillement, {topic} semblait plus proche et plus doux pour {name}.",
+        "Un cercle de lucioles guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon de merveille."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à une clairière; {topic} devint une douce étincelle à rêver.",
+        "Se sentant en sécurité, {name} laissa la forêt le bercer jusqu'au sommeil. {topic} s'était transformé en un ami magique.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les étoiles réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Royaume de princesse",
+      "opening": [
+        "Dans un royaume lointain, {name}, âgé de {age} ans, imaginait {topic} au milieu des murailles du château.",
+        "Sous des bannières scintillantes, {name}, {age} ans, rêvait de {topic} en regardant défiler les chevaliers.",
+        "Avec les jardins royaux, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de palais."
+      ],
+      "segments": [
+        "{name} marcha dans une grande salle, {tone}, et se dirigea vers {topic} sous des lustres étincelants.",
+        "Le long d'une cour pavée, {name} rencontra une princesse gentille qui lui murmura des secrets sur {topic}.",
+        "Un tapis rouge éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} au cœur du château.",
+        "Chaque torche respirait lentement et, à chaque lueur, {topic} semblait plus proche et plus doux pour {name}.",
+        "Un chemin de pétales de rose guida {name} vers l'endroit où {topic} scintillait, révélant une petite leçon de noblesse."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un trône; {topic} devint une couronne douce à rêver.",
+        "Se sentant en sécurité, {name} laissa le château le bercer jusqu'au sommeil. {topic} s'était transformé en un ami royal.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant la couronne réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Rêve de robot",
+      "opening": [
+        "Dans un atelier bourdonnant, {name}, âgé de {age} ans, imaginait {topic} parmi des circuits et engrenages.",
+        "Sous des lumières clignotantes, {name}, {age} ans, rêvait de {topic} en écoutant des bourdonnements métalliques.",
+        "Avec des écrans lumineux, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de robots amicaux."
+      ],
+      "segments": [
+        "{name} serra une vis sur un robot, {tone}, et suivit {topic} à travers des lignes de code et des étincelles.",
+        "Le long d'une rangée de gadgets, {name} rencontra un androïde joueur qui lui chuchota des secrets sur {topic}.",
+        "Un moteur vrombissant éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les engrenages.",
+        "Chaque machine respirait lentement et, à chaque bip, {topic} semblait plus proche et plus doux pour {name}.",
+        "Un circuit clignotant guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon dans les fils."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un panneau de contrôle; {topic} devint une étincelle douce à rêver.",
+        "Se sentant en sécurité, {name} laissa l'atelier le bercer jusqu'au sommeil. {topic} s'était transformé en un ami robotique.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant le doux bourdonnement réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Voyage de pirate",
+      "opening": [
+        "Sur un navire craquant, {name}, âgé de {age} ans, imaginait {topic} sur la mer ouverte.",
+        "Sous des voiles gonflées, {name}, {age} ans, rêvait de {topic} en sentant la brise marine.",
+        "Avec une brume salée, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de cartes au trésor."
+      ],
+      "segments": [
+        "{name} monta au mât, {tone}, et chercha {topic} à travers les vagues et les mouettes.",
+        "Le long du pont en bois, {name} rencontra un pirate joyeux qui lui chuchota des secrets sur {topic}.",
+        "Une vague étincelante éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les marées.",
+        "Chaque tonneau respirait lentement et, à chaque crête, {topic} semblait plus proche et plus doux pour {name}.",
+        "La lueur des lanternes guida {name} vers l'endroit où {topic} scintillait, révélant une petite leçon durant le voyage."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à une cabine; {topic} devint une douce vague à rêver.",
+        "Se sentant en sécurité, {name} laissa le navire le bercer jusqu'au sommeil. {topic} s'était transformé en un ami marin.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant la marée réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Pays des dinosaures",
+      "opening": [
+        "Dans une vallée préhistorique, {name}, âgé de {age} ans, imaginait {topic} parmi des dinosaures rugissants.",
+        "Sous l'ombre d'un volcan, {name}, {age} ans, rêvait de {topic} en observant des créatures géantes.",
+        "Avec des fougères anciennes, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de terres fossiles."
+      ],
+      "segments": [
+        "{name} monta un triceratops docile, {tone}, et chercha {topic} à travers des marais brumeux.",
+        "Le long d'une crête rocheuse, {name} rencontra un vélociraptor amical qui lui chuchota des secrets sur {topic}.",
+        "Une trace de météorite éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les empreintes.",
+        "Chaque fougère respirait lentement et, à chaque rugissement, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une ligne de lave incandescente guida {name} vers l'endroit où {topic} scintillait, révélant une petite leçon des âges."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à une caverne; {topic} devint un doux écho à rêver.",
+        "Se sentant en sécurité, {name} laissa le monde ancien le bercer jusqu'au sommeil. {topic} s'était transformé en un ami fossile.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant la terre réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Jardin des fées",
+      "opening": [
+        "Dans un jardin en fleurs, {name}, âgé de {age} ans, imaginait {topic} parmi des fées voletantes.",
+        "Sous des pétales et des lianes, {name}, {age} ans, rêvait de {topic} en regardant les papillons.",
+        "Avec des parfums doux, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de petites ailes."
+      ],
+      "segments": [
+        "{name} marcha sur un chemin de fleurs, {tone}, et atteignit {topic} sous des pétales perlés de rosée.",
+        "Le long d'une pierre mousseuse, {name} rencontra une fée étincelante qui lui murmura des secrets sur {topic}.",
+        "Une goutte arc-en-ciel éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les fleurs.",
+        "Chaque fleur respirait lentement et, à chaque brise, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une piste de coccinelles guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon de grâce."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un parterre; {topic} devint un doux parfum à rêver.",
+        "Se sentant en sécurité, {name} laissa le jardin le bercer jusqu'au sommeil. {topic} s'était transformé en un ami féerique.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les pétales réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Pays des neiges",
+      "opening": [
+        "Dans un pays enneigé, {name}, âgé de {age} ans, imaginait {topic} parmi les flocons tombants.",
+        "Sous des cieux givrants, {name}, {age} ans, rêvait de {topic} en faisant des anges dans la neige.",
+        "Avec l'air vif, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de magie hivernale."
+      ],
+      "segments": [
+        "{name} glissa sur une colline glacée, {tone}, et se précipita vers {topic} à travers des congères étincelantes.",
+        "Le long d'un étang gelé, {name} rencontra un bonhomme de neige amical qui lui murmura des secrets sur {topic}.",
+        "Un scintillement de givre éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi la neige.",
+        "Chaque flocon respirait lentement et, à chaque bourrasque, {topic} semblait plus proche et plus doux pour {name}.",
+        "Un glaçon étincelant guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon dans le froid."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à une cabane chaude; {topic} devint un doux flocon à rêver.",
+        "Se sentant en sécurité, {name} laissa l'hiver le bercer jusqu'au sommeil. {topic} s'était transformé en un ami neigeux.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant le givre réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Voyage dans le désert",
+      "opening": [
+        "À travers un désert doré, {name}, âgé de {age} ans, imaginait {topic} parmi les dunes et mirages.",
+        "Sous des soleils brûlants, {name}, {age} ans, rêvait de {topic} en marchant avec des chameaux.",
+        "Avec des vents chauds, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de sables sans fin."
+      ],
+      "segments": [
+        "{name} monta un chameau calme, {tone}, et traversa les vagues de sable vers {topic}.",
+        "Le long d'une dune silencieuse, {name} rencontra un renard du désert qui lui murmura des secrets sur {topic}.",
+        "Une lueur de chaleur éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les dunes.",
+        "Chaque grain respirait lentement et, à chaque rafale, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une oasis scintillante guida {name} vers l'endroit où {topic} ondulait, révélant une petite leçon sous le soleil."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à une tente; {topic} devint une douce dune à rêver.",
+        "Se sentant en sécurité, {name} laissa le désert le bercer jusqu'au sommeil. {topic} s'était transformé en un ami sableux.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant l'oasis réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Quête en montagne",
+      "opening": [
+        "Parmi des montagnes imposantes, {name}, âgé de {age} ans, imaginait {topic} sur des sommets rocheux.",
+        "Sous des cieux clairs, {name}, {age} ans, rêvait de {topic} en escaladant des sentiers escarpés.",
+        "Avec des brises fraîches, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de hauts sommets."
+      ],
+      "segments": [
+        "{name} gravit un sentier de montagne, {tone}, et chercha {topic} parmi les nuages et les falaises.",
+        "Le long d'une crête étroite, {name} rencontra une chèvre des montagnes qui lui murmura des secrets sur {topic}.",
+        "Un éclat de neige éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} près du sommet.",
+        "Chaque rocher respirait lentement et, à chaque pas, {topic} semblait plus proche et plus doux pour {name}.",
+        "Un sommet étincelant guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon au sommet du monde."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un chalet douillet; {topic} devint un doux écho à rêver.",
+        "Se sentant en sécurité, {name} laissa la montagne le bercer jusqu'au sommeil. {topic} s'était transformé en un ami de sommet.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant le vent réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Voyage dans le temps",
+      "opening": [
+        "À travers un portail tourbillonnant, {name}, âgé de {age} ans, imaginait {topic} à différentes époques.",
+        "Sous des horloges qui tournent, {name}, {age} ans, rêvait de {topic} en regardant les aiguilles bouger.",
+        "Avec des engrenages qui vrombissent, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de machines temporelles."
+      ],
+      "segments": [
+        "{name} entra dans une machine à voyager dans le temps, {tone}, et se dirigea vers {topic} à travers les âges.",
+        "Le long d'un chemin chronologique, {name} rencontra un historien sage qui lui murmura des secrets sur {topic}.",
+        "Un éclair de lumière éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} à travers les siècles.",
+        "Chaque tic tac respirait lentement et, à chaque tour, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une spirale de chiffres guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon à travers le temps."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à une capsule temporelle; {topic} devint un doux moment à rêver.",
+        "Se sentant en sécurité, {name} laissa l'horloge le bercer jusqu'au sommeil. {topic} s'était transformé en un ami intemporel.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les moments réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Odyssée souterraine",
+      "opening": [
+        "Dans une caverne cachée, {name}, âgé de {age} ans, imaginait {topic} parmi des cristaux scintillants.",
+        "Sous la croûte terrestre, {name}, {age} ans, rêvait de {topic} en écoutant les échos.",
+        "Avec la lumière d'une lanterne, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de merveilles souterraines."
+      ],
+      "segments": [
+        "{name} descendit un escalier en spirale, {tone}, et chercha {topic} à travers des tunnels et des grottes.",
+        "Le long d'une caverne lumineuse, {name} rencontra une taupe gentille qui lui chuchota des secrets sur {topic}.",
+        "Un éclat de cristal éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} sous la surface.",
+        "Chaque stalactite respirait lentement et, à chaque goutte, {topic} semblait plus proche et plus doux pour {name}.",
+        "Un rayon de soleil guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon sous terre."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à l'entrée d'une grotte; {topic} devint un doux écho à rêver.",
+        "Se sentant en sécurité, {name} laissa la terre le bercer jusqu'au sommeil. {topic} s'était transformé en un ami des cavernes.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les minéraux réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Vacances à la plage",
+      "opening": [
+        "Sur une plage de sable, {name}, âgé de {age} ans, imaginait {topic} sous le soleil chaud.",
+        "Au bord des vagues, {name}, {age} ans, rêvait de {topic} en construisant des châteaux de sable.",
+        "Avec des brises salées, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de coquillages."
+      ],
+      "segments": [
+        "{name} éclaboussa dans les vagues, {tone}, et chercha {topic} parmi les coquillages.",
+        "Le long d'un rivage ensoleillé, {name} rencontra un crabe amical qui lui murmura des secrets sur {topic}.",
+        "Un éclat de soleil éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les dunes.",
+        "Chaque vague respirait lentement et, à chaque marée, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une rangée d'étoiles de mer guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon au bord de la mer."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un hamac; {topic} devint une douce vague à rêver.",
+        "Se sentant en sécurité, {name} laissa l'océan le bercer jusqu'au sommeil. {topic} s'était transformé en un ami sablonneux.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant la marée réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Plaisir du cirque",
+      "opening": [
+        "Sous le grand chapiteau, {name}, âgé de {age} ans, imaginait {topic} parmi les numéros de cirque.",
+        "Autour des tentes colorées, {name}, {age} ans, rêvait de {topic} en regardant les acrobates voler.",
+        "Avec une odeur de pop-corn, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de sourires de clowns."
+      ],
+      "segments": [
+        "{name} s'équilibra sur une corde raide, {tone}, et atteignit {topic} au-dessus de la foule qui applaudissait.",
+        "Le long d'un cercle de lumière, {name} rencontra un clown riant qui lui murmura des secrets sur {topic}.",
+        "Un éclat de confettis éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les numéros.",
+        "Chaque roulement de tambour respirait lentement et, à chaque battement, {topic} semblait plus proche et plus doux pour {name}.",
+        "Un défilé d'éléphants guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon sous le chapiteau."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à une roulotte de cirque; {topic} devint une douce mélodie à rêver.",
+        "Se sentant en sécurité, {name} laissa le cirque le bercer jusqu'au sommeil. {topic} s'était transformé en un ami joueur.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les rires réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Amis de la ferme",
+      "opening": [
+        "Sur une ferme ensoleillée, {name}, âgé de {age} ans, imaginait {topic} parmi les granges et les champs.",
+        "Parmi des bottes de foin dorées, {name}, {age} ans, rêvait de {topic} en écoutant les coqs chanter.",
+        "Avec des odeurs de terre, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et d'animaux de ferme."
+      ],
+      "segments": [
+        "{name} conduisit un tracteur, {tone}, et chercha {topic} à travers les champs.",
+        "Le long d'une clôture en bois, {name} rencontra une chèvre amicale qui lui murmura des secrets sur {topic}.",
+        "Un rayon de soleil éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les cultures.",
+        "Chaque grange respirait lentement et, à chaque meuglement, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une rangée de tournesols guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon dans la prairie."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un grenier; {topic} devint une botte douce à rêver.",
+        "Se sentant en sécurité, {name} laissa la ferme le bercer jusqu'au sommeil. {topic} s'était transformé en un ami de la grange.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les champs réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Visite au zoo",
+      "opening": [
+        "Dans un zoo animé, {name}, âgé de {age} ans, imaginait {topic} parmi des animaux rugissants.",
+        "Près des enclos, {name}, {age} ans, rêvait de {topic} en regardant les zèbres et les lions.",
+        "Avec des bavardages excités, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de visites au zoo."
+      ],
+      "segments": [
+        "{name} donna à manger à une girafe, {tone}, et se dirigea vers {topic} le long des allées bordées d'enclos.",
+        "Au bord d'une piscine de pingouins, {name} rencontra un gardien joyeux qui lui murmura des secrets sur {topic}.",
+        "Un rugissement de lion éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les expositions.",
+        "Chaque cage respirait lentement et, à chaque appel, {topic} semblait plus proche et plus doux pour {name}.",
+        "Un sentier d'empreintes guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon dans le parc."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à une jeep de safari; {topic} devint un rugissement doux à rêver.",
+        "Se sentant en sécurité, {name} laissa le zoo le bercer jusqu'au sommeil. {topic} s'était transformé en un ami animal.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les gazouillis réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Île mystérieuse",
+      "opening": [
+        "Sur une île cachée, {name}, âgé de {age} ans, imaginait {topic} parmi des palmiers et des grottes.",
+        "Sous un soleil tropical, {name}, {age} ans, rêvait de {topic} en naviguant autour de la baie.",
+        "Avec des vagues douces, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de criques secrètes."
+      ],
+      "segments": [
+        "{name} suivit une carte au trésor, {tone}, et chercha {topic} sur des sentiers sablonneux.",
+        "Le long d'une clairière ombragée, {name} rencontra un perroquet bavard qui lui murmura des secrets sur {topic}.",
+        "Une lueur de sable éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les rochers.",
+        "Chaque cocotier respirait lentement et, à chaque brise, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une étincelle du lagon guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon au bord du rivage."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un hamac; {topic} devint un trésor doux à rêver.",
+        "Se sentant en sécurité, {name} laissa l'île le bercer jusqu'au sommeil. {topic} s'était transformé en un ami tropical.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les vagues réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Ville arc-en-ciel",
+      "opening": [
+        "Dans une ville vibrante, {name}, âgé de {age} ans, imaginait {topic} sous des arcs-en-ciel.",
+        "Le long des rues colorées, {name}, {age} ans, rêvait de {topic} en regardant les lumières clignoter.",
+        "Avec des flaques brillantes, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de routes animées."
+      ],
+      "segments": [
+        "{name} sauta sur les passages piétons, {tone}, et chercha {topic} parmi les enseignes lumineuses.",
+        "Le long d'un marché animé, {name} rencontra un artiste de rue qui lui murmura des secrets sur {topic}.",
+        "Une lumière néon éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les bâtiments.",
+        "Chaque voiture respirait lentement et, à chaque klaxon, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une rangée de lampadaires guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon dans l'agitation."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un banc de ville; {topic} devint une douce lumière à rêver.",
+        "Se sentant en sécurité, {name} laissa la ville le bercer jusqu'au sommeil. {topic} s'était transformé en un ami urbain.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les lumières réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Sauvetage de superhéros",
+      "opening": [
+        "Dans une ville de héros, {name}, âgé de {age} ans, imaginait {topic} tandis que les capes volaient.",
+        "Sous de hauts gratte-ciel, {name}, {age} ans, rêvait de {topic} aux côtés de superhéros courageux.",
+        "Avec des sirènes hurlantes, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de sauvetages."
+      ],
+      "segments": [
+        "{name} enfila une cape, {tone}, et vola vers {topic} au-dessus des toits.",
+        "Le long d'une avenue animée, {name} rencontra un héros masqué qui lui murmura des secrets sur {topic}.",
+        "Un éclair illumina le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} au milieu de l'action.",
+        "Chaque signal respirait lentement et, à chaque appel, {topic} semblait plus proche et plus doux pour {name}.",
+        "Un rayon de lumière guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon de bravoure."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à une base secrète; {topic} devint une douce mission à rêver.",
+        "Se sentant en sécurité, {name} laissa les héros le bercer jusqu'au sommeil. {topic} s'était transformé en un ami puissant.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les sirènes réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Vacances hawaïennes",
+      "opening": [
+        "Sur une île tropicale, {name}, âgé de {age} ans, imaginait {topic} parmi des palmiers se balançant.",
+        "Sous le regard d'un volcan, {name}, {age} ans, rêvait de {topic} en jouant du ukulélé.",
+        "Avec des colliers de fleurs, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de luaus."
+      ],
+      "segments": [
+        "{name} dansa une hula, {tone}, et chercha {topic} le long de plages de sable.",
+        "Sur un rocher de lave, {name} rencontra un gecko sympathique qui lui murmura des secrets sur {topic}.",
+        "Un éclat du coucher de soleil éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} sous les vagues.",
+        "Chaque palmier respirait lentement et, à chaque brise, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une rangée de torches tiki guida {name} vers l'endroit où {topic} scintillait, révélant une petite leçon près du feu."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un hamac; {topic} devint une douce fleur à rêver.",
+        "Se sentant en sécurité, {name} laissa l'île le bercer jusqu'au sommeil. {topic} s'était transformé en un ami paradisiaque.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les vagues réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Spectacle spatial",
+      "opening": [
+        "Dans un carnaval cosmique, {name}, âgé de {age} ans, imaginait {topic} parmi des poussières d'étoiles.",
+        "Sous une pluie de météorites, {name}, {age} ans, rêvait de {topic} en regardant des danseurs célestes.",
+        "Avec des galaxies en spirale, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de spectacles cosmiques."
+      ],
+      "segments": [
+        "{name} tourna en apesanteur, {tone}, et atteignit {topic} sous des constellations néon.",
+        "Le long d'une planète aux anneaux, {name} rencontra un clown cosmique qui lui murmura des secrets sur {topic}.",
+        "Un rayon de nébuleuse éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les comètes.",
+        "Chaque astéroïde respirait lentement et, à chaque rotation, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une spirale de galaxies guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon dans le cosmos."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un siège de fusée; {topic} devint une douce constellation à rêver.",
+        "Se sentant en sécurité, {name} laissa le cosmos le bercer jusqu'au sommeil. {topic} s'était transformé en un ami astral.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les étoiles réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Jardin secret",
+      "opening": [
+        "Derrière une porte cachée, {name}, âgé de {age} ans, imaginait {topic} parmi des chemins sinueux.",
+        "Sous des arches de lierre, {name}, {age} ans, rêvait de {topic} en écoutant les oiseaux chanter.",
+        "Avec des feuilles qui bruissaient, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de fleurs écloses."
+      ],
+      "segments": [
+        "{name} ouvrit une vieille porte, {tone}, et suivit {topic} sur un chemin couvert de mousse.",
+        "Au bord d'un étang caché, {name} rencontra un rouge-gorge curieux qui lui murmura des secrets sur {topic}.",
+        "Un éclair de soleil éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} parmi les haies.",
+        "Chaque pierre respirait lentement et, à chaque pas, {topic} semblait plus proche et plus doux pour {name}.",
+        "Un tourbillon de papillons guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon derrière la porte."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un coin secret; {topic} devint une fleur douce à rêver.",
+        "Se sentant en sécurité, {name} laissa le jardin le bercer jusqu'au sommeil. {topic} s'était transformé en un ami caché.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les pétales réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    },
+    {
+      "name": "Chasse au trésor",
+      "opening": [
+        "Sur une carte de mystères, {name}, âgé de {age} ans, imaginait {topic} marquée d'un X.",
+        "Sous un ciel de secrets, {name}, {age} ans, rêvait de {topic} en lisant des indices.",
+        "Avec une boussole en main, {name}, âgé de {age}, se laissait aller à des pensées de {topic} et de coffres cachés."
+      ],
+      "segments": [
+        "{name} creusa dans le sable, {tone}, et chercha {topic} en suivant la ligne pointillée.",
+        "Le long d'un sentier bordé de palmiers, {name} rencontra un perroquet malin qui lui murmura des secrets sur {topic}.",
+        "Un éclat d'or éclaira le chemin alors que {name}, {tone}, découvrit une leçon sur {topic} sous la carte.",
+        "Chaque pas respirait lentement et, à chaque indice, {topic} semblait plus proche et plus doux pour {name}.",
+        "Une étincelle à l'horizon guida {name} vers l'endroit où {topic} brillait, révélant une petite leçon d'aventure."
+      ],
+      "closing": [
+        "De retour chez lui, le lit de {name} ressemblait à un coffre; {topic} devint un bijou doux à rêver.",
+        "Se sentant en sécurité, {name} laissa le voyage le bercer jusqu'au sommeil. {topic} s'était transformé en un ami aventureux.",
+        "La lune sourit à {name}, et {topic} s'endormit aussi, laissant les indices réparer le cœur et l'esprit."
+      ],
+      "breathing": "Inspire par le nez pendant 3, bloque 2, expire lentement pendant 4. Répète trois fois, très doucement.",
+      "moral": "Moralité : Même les grands sujets deviennent légers lorsque l'on respire calmement et que l'on écoute son cœur.",
+      "tone_map": {
+        "Doux": "tout doucement, comme une brise tiède",
+        "Aventurier": "avec courage et curiosité",
+        "Drôle": "en riant de petites surprises",
+        "Magique": "dans un monde scintillant de surprises",
+        "Apaisant": "avec un calme profond et rassurant"
+      },
+      "title_label": "Histoire du soir",
+      "default_name": "le enfant",
+      "default_age": "6",
+      "default_topic": "une douce idée"
+    }
+  ]
+}

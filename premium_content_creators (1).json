@@ -1,0 +1,374 @@
+{
+  "English": [
+    {
+      "name": "Celestial Dreamscape",
+      "opening": [
+        "Among silver-dusted nebulae, {name}, age {age}, felt {topic} calling from distant galaxies where dreams are born.",
+        "In the cosmic nursery where stars learn to shine, {name}, {age}, discovered {topic} floating like stardust through infinite space.",
+        "Beyond the edge of the known universe, {name}, {age} years young, encountered {topic} in the whisper of solar winds and comet trails."
+      ],
+      "segments": [
+        "Riding beams of aurora light, {name} danced {tone} through asteroid gardens where {topic} bloomed in crystalline formations.",
+        "A constellation of ancient wisdom appeared, spelling out secrets about {topic} that only hearts filled with wonder could decipher.",
+        "Through rings of Saturn made of liquid moonlight, {name} glided {tone}, discovering how {topic} connects all living things across the cosmos.",
+        "In a nebula library where thoughts become visible, {name} read stories of {topic} written in languages of pure emotion.",
+        "The Milky Way spiraled gently around {name}, {tone}, as {topic} revealed itself to be the very music that keeps planets dancing in harmony.",
+        "Meteor showers carried messages from future selves, each spark containing a piece of wisdom about {topic} that {name} needed to remember."
+      ],
+      "closing": [
+        "Floating back to Earth on a cloud of cosmic dust, {name} tucked {topic} safely into their heart, where it would glow softly through every dream.",
+        "As {name} settled into bed, the stars winked knowingly, and {topic} became a gentle lullaby sung by the universe itself.",
+        "The moon reached down with silver fingers to tuck {name} in, whispering that {topic} would always be their guiding star through any darkness."
+      ],
+      "breathing": "Breathe in starlight for 4 counts, hold the cosmic energy for 3, release it slowly for 6 counts like a gentle solar wind. Feel the universe breathing with you.",
+      "moral": "Every soul is a star in the grand constellation of existence. When we breathe with the cosmos, even our biggest worries become tiny specks of light in an infinite tapestry of love.",
+      "tone_map": {
+        "Gentle": "like a whisper of solar wind",
+        "Adventurous": "with the boldness of supernovas",
+        "Funny": "giggling with the mischief of dancing planets",
+        "Magical": "shimmering with the power of creation itself",
+        "Soothing": "flowing like the eternal rhythm of celestial tides"
+      },
+      "title_label": "Cosmic Bedtime Journey",
+      "default_name": "little star",
+      "default_age": "6",
+      "default_topic": "a cosmic wonder"
+    },
+    {
+      "name": "Enchanted Forest Depths",
+      "opening": [
+        "In the heart of an ancient forest where time moves differently, {name}, age {age}, felt {topic} stirring among roots older than memory.",
+        "Through mist that sparkles with fairy dust, {name}, {age}, wandered into a woodland where {topic} grows like the most beautiful secret.",
+        "Beneath a canopy woven from dreams and moonbeams, {name}, {age} years wise, discovered {topic} humming in the language of growing things."
+      ],
+      "segments": [
+        "Following a path of luminescent mushrooms, {name} moved {tone} deeper into the forest's heart, where {topic} pulsed with the rhythm of ancient magic.",
+        "A wise old oak tree, whose branches held centuries of stories, whispered to {name} about the true nature of {topic} and its connection to all living things.",
+        "Through groves where flowers sing lullabies to sleeping deer, {name} journeyed {tone}, learning how {topic} nurtures growth in the most unexpected places.",
+        "In a clearing where fireflies write poetry in the air, {name} discovered that {topic} is the secret language that all forest creatures understand.",
+        "A babbling brook shared its ancient wisdom with {name}, {tone}, revealing how {topic} flows like water, always finding its way to where it's needed most.",
+        "Among the twisted roots of fairy-tale trees, {name} found a hidden grotto where {topic} glowed like captured moonlight in pools of crystal water."
+      ],
+      "closing": [
+        "As {name} followed the silver thread of forest magic back home, {topic} settled into their heart like a seed that would bloom with every kind deed.",
+        "The forest bid {name} farewell with a symphony of rustling leaves, promising that {topic} would always be their companion in moments of wonder.",
+        "Tucked safely in bed, {name} could still hear the forest's gentle song, with {topic} woven into every note like a lullaby of earth and sky."
+      ],
+      "breathing": "Breathe in the green scent of growing things for 4, hold like a tree standing strong for 2, exhale like wind through leaves for 6. Feel roots growing from your heart.",
+      "moral": "In the forest of life, we are all connected by invisible roots of kindness. When we tend to others with care, our own hearts grow stronger and more beautiful.",
+      "tone_map": {
+        "Gentle": "soft as moss on ancient stone",
+        "Adventurous": "brave as explorers of hidden groves",
+        "Funny": "playful as squirrels in springtime",
+        "Magical": "radiant with forest enchantment",
+        "Soothing": "peaceful as dawn mist through the trees"
+      },
+      "title_label": "Forest Dream Tale",
+      "default_name": "little seedling",
+      "default_age": "6",
+      "default_topic": "a forest mystery"
+    },
+    {
+      "name": "Ocean's Crystalline Depths",
+      "opening": [
+        "In the deepest trenches where sunlight becomes liquid gold, {name}, age {age}, felt {topic} flowing through underwater canyons of wonder.",
+        "Beneath waves that hold the memories of every ship that ever sailed, {name}, {age}, dove into waters where {topic} swims with schools of liquid light.",
+        "In coral cities built by tiny architects of the sea, {name}, {age} years deep, discovered {topic} pulsing in the heartbeat of tidal rhythms."
+      ],
+      "segments": [
+        "Swimming alongside dolphins made of moonbeams, {name} glided {tone} through kelp forests where {topic} grew in gardens of swaying grace.",
+        "An ancient sea turtle, carrying continents of wisdom on its shell, shared with {name} the deepest secrets about {topic} and the ocean's endless patience.",
+        "Through underwater mountains crowned with coral castles, {name} traveled {tone}, discovering how {topic} creates beauty in the pressure of the depths.",
+        "In caverns where bioluminescent creatures paint stories on the walls, {name} read tales of {topic} written in languages of living light.",
+        "A gentle whale song echoed through the water, teaching {name} {tone} that {topic} is the melody that connects all ocean life in harmony.",
+        "Among fields of sea anemones that dance with the current, {name} learned how {topic} moves like water, always flowing toward love and understanding."
+      ],
+      "closing": [
+        "Surfacing on waves of liquid starlight, {name} carried {topic} back to shore, where it would ebb and flow in their heart like eternal tides.",
+        "As {name} dried off in the moon's silver light, the ocean whispered promises that {topic} would always return to them like waves to the shore.",
+        "Safe in bed, {name} could still feel the ocean's gentle rocking, with {topic} flowing through their dreams like currents of pure peace."
+      ],
+      "breathing": "Breathe in like waves gathering strength for 5, pause like the still moment before the wave breaks for 2, exhale like water returning to the sea for 7.",
+      "moral": "Like the ocean, our hearts are vast and deep. When we learn to flow with life's currents instead of fighting them, we discover treasures hidden in the depths of our kindness.",
+      "tone_map": {
+        "Gentle": "flowing like calm tides at dawn",
+        "Adventurous": "bold as explorers of the deep",
+        "Funny": "playful as dolphins in the surf",
+        "Magical": "shimmering with the mystery of the abyss",
+        "Soothing": "peaceful as still waters at sunset"
+      },
+      "title_label": "Deep Sea Dream",
+      "default_name": "little pearl",
+      "default_age": "6",
+      "default_topic": "an ocean secret"
+    },
+    {
+      "name": "Quantum Butterfly Garden",
+      "opening": [
+        "In a garden where butterflies paint reality with their wings, {name}, age {age}, watched {topic} transform into colors that don't exist in ordinary worlds.",
+        "Among flowers that bloom in multiple dimensions simultaneously, {name}, {age}, discovered {topic} floating between possibilities like quantum magic.",
+        "In a greenhouse made of crystallized time, {name}, {age} years curious, found {topic} growing in the space between heartbeats and thoughts."
+      ],
+      "segments": [
+        "Following a butterfly whose wings showed different universes, {name} fluttered {tone} through gardens where {topic} existed in every possible form at once.",
+        "A wise caterpillar preparing for transformation shared with {name} the secret that {topic} is always becoming something more beautiful than we can imagine.",
+        "Through mazes of mirror-flowers reflecting infinite possibilities, {name} danced {tone}, learning that {topic} grows stronger when viewed from many angles.",
+        "In chrysalis chambers where dreams crystallize into reality, {name} witnessed how {topic} transforms ordinary moments into extraordinary memories.",
+        "A quantum rose that bloomed in seven dimensions simultaneously whispered to {name} {tone} about the hidden connections that make {topic} possible.",
+        "Among probability clouds shaped like dancing butterflies, {name} discovered that {topic} exists in the beautiful uncertainty between what is and what could be."
+      ],
+      "closing": [
+        "As {name} emerged from the quantum garden, {topic} settled into their heart like a butterfly choosing its favorite flower, ready to transform any ordinary day into magic.",
+        "The garden's butterflies formed a rainbow bridge back to reality, carrying {name} home with {topic} gently folded in the wings of possibility.",
+        "In bed, {name} felt {topic} flutter softly in their chest, knowing that tomorrow would bring new transformations and beautiful surprises."
+      ],
+      "breathing": "Breathe in possibilities for 4 like a butterfly sipping nectar, hold transformation for 3 like a chrysalis forming, release change gently for 5 like wings unfurling.",
+      "moral": "We are all butterflies in the quantum garden of life. Every moment holds infinite possibilities, and when we approach the unknown with wonder, we help beautiful new realities bloom into existence.",
+      "tone_map": {
+        "Gentle": "delicate as butterfly kisses",
+        "Adventurous": "bold as explorers of possibility",
+        "Funny": "giggly as caterpillars doing quantum yoga",
+        "Magical": "shimmering with probability rainbows",
+        "Soothing": "peaceful as chrysalis dreams"
+      },
+      "title_label": "Quantum Dream Flight",
+      "default_name": "little metamorph",
+      "default_age": "6",
+      "default_topic": "a quantum wonder"
+    },
+    {
+      "name": "Crystal Cave Meditation",
+      "opening": [
+        "Deep beneath the earth where pressure creates beauty, {name}, age {age}, felt {topic} resonating through crystal formations older than civilizations.",
+        "In caverns that sing with the frequency of pure intention, {name}, {age}, discovered {topic} growing in chambers where thoughts become gems.",
+        "Among stalactites that hold the memory of every raindrop that ever fell, {name}, {age} years patient, found {topic} crystallizing in moments of perfect stillness."
+      ],
+      "segments": [
+        "Walking through galleries of amethyst and rose quartz, {name} moved {tone} deeper underground, where {topic} hummed in harmonics of healing and hope.",
+        "A crystal spirit, formed from centuries of mineral dreams, taught {name} how {topic} grows strongest in darkness, like gems forming under pressure.",
+        "Through chambers where echo and silence dance together, {name} traveled {tone}, learning that {topic} speaks clearest when the world above grows quiet.",
+        "In pools of liquid crystal that reflect the soul's true nature, {name} saw how {topic} polishes rough edges into facets of compassion.",
+        "A formation of singing crystals created melodies just for {name}, {tone}, revealing that {topic} has its own frequency that resonates with every heart.",
+        "Among geodes that crack open to reveal hidden galaxies inside, {name} discovered that {topic} often hides its greatest beauty until we're ready to receive it."
+      ],
+      "closing": [
+        "Ascending from the crystal depths with pockets full of sparkling wisdom, {name} carried {topic} back to the surface, where it would shine in even the darkest moments.",
+        "The cave's crystals formed a constellation of light to guide {name} home, promising that {topic} would always help them find their way back to inner peace.",
+        "In the soft darkness of bedtime, {name} felt {topic} glowing gently within them, a crystal cave of calm in the center of their being."
+      ],
+      "breathing": "Breathe in the stillness of deep earth for 6, hold like crystal forming for 4, exhale clarity for 8. Feel your breath becoming a gentle underground river.",
+      "moral": "Like crystals formed in darkness, our most beautiful qualities often develop during life's challenging moments. When we practice patience and inner stillness, we become beacons of light for others.",
+      "tone_map": {
+        "Gentle": "soft as light through amethyst",
+        "Adventurous": "brave as cave explorers with headlamps",
+        "Funny": "giggly as echoes playing hide and seek",
+        "Magical": "glowing with mineral mysticism",
+        "Soothing": "peaceful as underground springs"
+      },
+      "title_label": "Crystal Cave Journey",
+      "default_name": "little geode",
+      "default_age": "6",
+      "default_topic": "a crystalline truth"
+    },
+    {
+      "name": "Time Garden Sanctuary",
+      "opening": [
+        "In a garden where every season exists simultaneously, {name}, age {age}, watched {topic} bloom across all moments that ever were or will be.",
+        "Among clockwork flowers that chime with the hours of the heart, {name}, {age}, discovered {topic} growing in the eternal now between seconds.",
+        "In flower beds planted by past and future selves working together, {name}, {age} years timeless, found {topic} rooted in the soil of infinite possibility."
+      ],
+      "segments": [
+        "Following paths that spiral through linear time, {name} wandered {tone} among roses that remember every sunrise and forget-me-nots that hold tomorrow's hope.",
+        "A gardener made of starlight and memories tended plots where {topic} grew in patterns that connected every moment {name} had ever felt truly alive.",
+        "Through arbors woven from past laughter and future dreams, {name} strolled {tone}, learning that {topic} exists in the eternal garden of the present moment.",
+        "In a greenhouse where time moves like honey, {name} watched {topic} bloom in slow motion, revealing the intricate beauty hidden in each unfolding second.",
+        "A sundial made of crystallized moments cast shadows that spelled out messages about {topic} in languages that only the heart could read.",
+        "Among perennial wisdom that blooms year after year, {name} discovered {tone} that {topic} is the seed of every good thing that will ever grow in their life."
+      ],
+      "closing": [
+        "As {name} stepped out of the time garden and back into the flowing river of normal hours, {topic} remained planted in their heart, ready to bloom whenever needed.",
+        "The garden's clockwork gates closed with a gentle chime, but {name} carried {topic} with them, knowing that the eternal now is always available in moments of mindful breathing.",
+        "In bed, {name} felt {topic} growing roots through all their tomorrows, promising that each new day would bring fresh opportunities for wonder and growth."
+      ],
+      "breathing": "Breathe in this precious moment for 5, hold the gift of now for 3, exhale gratitude for all time for 7. Feel yourself rooted in the eternal garden of presence.",
+      "moral": "Time is not a river carrying us away, but a garden where every moment can bloom with meaning. When we plant seeds of kindness in the present, they grow into forests of joy across all our tomorrows.",
+      "tone_map": {
+        "Gentle": "patient as seasons changing",
+        "Adventurous": "excited as time travelers on first journey",
+        "Funny": "playful as clocks doing cartwheels",
+        "Magical": "mysterious as temporal auroras",
+        "Soothing": "peaceful as eternal sunsets"
+      },
+      "title_label": "Temporal Garden Dream",
+      "default_name": "little timekeeper",
+      "default_age": "6",
+      "default_topic": "a timeless wonder"
+    },
+    {
+      "name": "Cloud City of Emotions",
+      "opening": [
+        "High above the weather where feelings take shape in the sky, {name}, age {age}, found {topic} floating among clouds that rain tears of joy and snow compassion.",
+        "In a metropolis built from crystallized emotions, {name}, {age}, discovered {topic} in buildings made of solidified laughter and bridges of pure empathy.",
+        "Among cloud formations that spell out the secret names of feelings, {name}, {age} years emotional, encountered {topic} in a sky palace where hearts learn to fly."
+      ],
+      "segments": [
+        "Walking on rainbow bridges between emotion clouds, {name} danced {tone} through districts where {topic} manifested as gentle rain that waters the gardens of understanding.",
+        "A wise cloud shepherd who herds feelings across the sky taught {name} that {topic} is the golden thread connecting every heart that has ever felt deeply.",
+        "Through neighborhoods of cumulus kindness and cirrus courage, {name} traveled {tone}, learning that {topic} grows stronger when shared with others who understand.",
+        "In a library of cloud books where emotions tell their stories, {name} read how {topic} has inspired countless acts of beauty throughout the history of feeling.",
+        "A storm of creative passion showed {name} {tone} that even difficult feelings about {topic} can transform into rain that helps new emotions grow.",
+        "Among aurora feelings that paint the sky with colors beyond naming, {name} discovered that {topic} is the masterpiece that all emotions collaborate to create."
+      ],
+      "closing": [
+        "Gliding down on a cloud of pure contentment, {name} brought {topic} back to earth, where it would weather every storm and celebrate every rainbow.",
+        "The cloud city sent {name} home on winds of well-wishes, promising that {topic} would always have a place in the sky palace of their heart.",
+        "As {name} settled into bed, {topic} drifted gently through their dreams like the softest cloud, bringing peaceful sleep and tomorrow's clear skies."
+      ],
+      "breathing": "Breathe in like clouds gathering moisture for 4, hold like the pause before rain for 3, exhale like gentle precipitation for 6. Feel your emotions settling like morning dew.",
+      "moral": "Our emotions are like weather in the sky of our hearts - they come and go, but they all have purpose. When we welcome each feeling with curiosity instead of judgment, we create inner climates where beautiful things can grow.",
+      "tone_map": {
+        "Gentle": "soft as morning mist",
+        "Adventurous": "bold as storm chasers",
+        "Funny": "giggly as tickling clouds",
+        "Magical": "luminous as emotion auroras",
+        "Soothing": "calm as cloudless skies"
+      },
+      "title_label": "Emotional Sky Journey",
+      "default_name": "little weather-maker",
+      "default_age": "6",
+      "default_topic": "an emotional truth"
+    },
+    {
+      "name": "Library of Living Stories",
+      "opening": [
+        "In a library where books write themselves and stories come alive, {name}, age {age}, found {topic} shelved between volumes of possibility and encyclopedias of wonder.",
+        "Among books that glow when they contain exactly what you need to read, {name}, {age}, discovered {topic} in a story that was waiting specifically for them to find it.",
+        "In reading rooms where fictional characters visit to share their wisdom, {name}, {age} years literary, encountered {topic} in conversations with heroes who had faced similar questions."
+      ],
+      "segments": [
+        "Following a card catalog that sorts by emotional truth rather than alphabet, {name} searched {tone} through sections where {topic} appeared in every genre from poetry to adventure.",
+        "A librarian made of words and punctuation marks helped {name} understand that {topic} is the plot thread that connects every meaningful story ever told.",
+        "Through galleries where illustrations step out of their books to dance, {name} walked {tone}, watching how {topic} inspired artists to create beauty across centuries.",
+        "In a reading alcove where books read themselves aloud, {name} listened to how {topic} had appeared in bedtime stories told by grandparents around the world.",
+        "A section of books written by future selves showed {name} {tone} how understanding {topic} now would help them write beautiful chapters in their own life story.",
+        "Among shelves that rearrange themselves based on what readers need most, {name} found that books about {topic} always moved themselves within easy reach."
+      ],
+      "closing": [
+        "Checking out armloads of wisdom about {topic}, {name} carried the library's magic home, knowing that the best stories are the ones we live with open hearts.",
+        "The library's books waved their pages in farewell, promising {name} that {topic} would continue to unfold like the most beautiful story they would ever help write.",
+        "In bed with a head full of living stories, {name} felt {topic} settling into their dreams, ready to help them author tomorrow's adventures with courage and joy."
+      ],
+      "breathing": "Breathe in like turning a page to discover something wonderful for 5, pause like the moment before a story begins for 2, exhale like sharing a beautiful tale for 8.",
+      "moral": "We are all both authors and characters in the great library of existence. When we approach life like a story where {topic} is the theme, every challenge becomes a plot twist leading to growth, and every kindness becomes a line worth remembering.",
+      "tone_map": {
+        "Gentle": "soft as whispered bedtime stories",
+        "Adventurous": "exciting as quest narratives",
+        "Funny": "amusing as comedy chapters",
+        "Magical": "enchanting as fairy tale realms",
+        "Soothing": "peaceful as poetry readings"
+      },
+      "title_label": "Living Story Adventure",
+      "default_name": "little author",
+      "default_age": "6",
+      "default_topic": "a story element"
+    },
+    {
+      "name": "Inventor's Dream Workshop",
+      "opening": [
+        "In a workshop where imagination becomes machinery, {name}, age {age}, found {topic} powering contraptions that solve problems with creativity and heart.",
+        "Among gears that turn dreams into reality, {name}, {age}, discovered {topic} in blueprints for machines that run on kindness and wonder.",
+        "In laboratories where the impossible is just another Tuesday, {name}, {age} years inventive, encountered {topic} in experiments that mix science with pure magic."
+      ],
+      "segments": [
+        "Operating a machine that translates feelings into useful inventions, {name} worked {tone} to design solutions where {topic} became the most important component.",
+        "A robot assistant powered by curiosity and compassion helped {name} understand that the best inventions always make {topic} more accessible to everyone.",
+        "Through workshops where mistakes transform into unexpected breakthroughs, {name} tinkered {tone}, learning that {topic} grows stronger through creative problem-solving.",
+        "In a room full of prototypes for a better world, {name} saw how {topic} had inspired inventors throughout history to create tools that bring people together.",
+        "A 3D printer that manifests ideas from pure intention showed {name} {tone} that {topic} can be built into every creation when we design with love and purpose.",
+        "Among flying machines powered by hope and submarines that dive into the depths of understanding, {name} discovered that {topic} is the fuel for humanity's greatest innovations."
+      ],
+      "closing": [
+        "With pockets full of small inventions that make {topic} easier to share, {name} returned home ready to build a more beautiful world one creative solution at a time.",
+        "The workshop's machines hummed a farewell symphony, promising {name} that {topic} would inspire their own inventive spirit whenever problems needed creative solving.",
+        "Drifting off to sleep in a bed that felt like a cozy invention for dreams, {name} felt {topic} sparking with new possibilities for tomorrow's creations."
+      ],
+      "breathing": "Breathe in inspiration like steam powering an idea engine for 4, hold creativity like gears aligning perfectly for 3, exhale innovation like a beautiful machine working smoothly for 6.",
+      "moral": "Every problem is an invitation to invent, and every invention is an opportunity to express love in new ways. When we approach challenges with the spirit of a curious inventor, we discover that {topic} provides the blueprint for solutions that make the world more wonderful.",
+      "tone_map": {
+        "Gentle": "careful as clockwork precision",
+        "Adventurous": "bold as experimental prototypes",
+        "Funny": "playful as Rube Goldberg machines",
+        "Magical": "mystical as impossible inventions",
+        "Soothing": "harmonious as well-oiled machines"
+      },
+      "title_label": "Innovation Dream Lab",
+      "default_name": "little inventor",
+      "default_age": "6",
+      "default_topic": "an innovative idea"
+    },
+    {
+      "name": "Healing Arts Sanctuary",
+      "opening": [
+        "In a sanctuary where every art form has healing power, {name}, age {age}, found {topic} expressed through paintings that mend hearts and songs that cure sadness.",
+        "Among studios where creativity becomes medicine, {name}, {age}, discovered {topic} in masterpieces created by artists who understood that beauty heals the world.",
+        "In galleries where art reaches out to embrace visitors, {name}, {age} years artistic, encountered {topic} in works that transformed pain into profound beauty."
+      ],
+      "segments": [
+        "Painting with colors that change based on the artist's intentions, {name} created {tone} artwork where {topic} became visible as swirls of healing light.",
+        "A wise art therapist made of sculpted compassion showed {name} how {topic} appears in every creative expression when artists work from a place of love.",
+        "Through dance studios where movement speaks louder than words, {name} moved {tone}, learning that {topic} flows through bodies like music made visible.",
+        "In a concert hall where instruments play themselves to comfort broken hearts, {name} heard how {topic} resonates in melodies that reach the deepest places of the soul.",
+        "A poetry corner where words arrange themselves into perfect healing verses shared with {name} {tone} how {topic} lives in the spaces between syllables and the silence after sentences.",
+        "Among sculptures that grow and change to meet each viewer's needs, {name} discovered that {topic} is the raw material from which all healing art is created."
+      ],
+      "closing": [
+        "With hands stained by healing colors and a heart full of artistic medicine, {name} returned home knowing that {topic} could be expressed through any creative act.",
+        "The sanctuary's artworks waved goodbye with brushes and instruments, promising {name} that {topic} would always inspire their own creative healing powers.",
+        "In bed surrounded by the invisible masterpieces they'd helped create, {name} felt {topic} painting dreams in colors of peace and restoration."
+      ],
+      "breathing": "Breathe in creative energy like an artist preparing to create for 5, hold inspiration like a brush poised over canvas for 2, exhale beauty like art coming to life for 8.",
+      "moral": "Every person is both an artist and a masterpiece. When we express {topic} through creativity - whether in drawings, songs, stories, or simple acts of beauty - we become healers helping to paint the world in more loving colors.",
+      "tone_map": {
+        "Gentle": "delicate as watercolor washes",
+        "Adventurous": "bold as abstract expressionism",
+        "Funny": "playful as cartoon animations",
+        "Magical": "enchanting as surreal dreamscapes",
+        "Soothing": "peaceful as impressionist gardens"
+      },
+      "title_label": "Creative Healing Journey",
+      "default_name": "little artist",
+      "default_age": "6",
+      "default_topic": "a healing truth"
+    }
+  ],
+  "Français": [
+    {
+      "name": "Royaume des Nuages Dorés",
+      "opening": [
+        "Dans un royaume où les nuages sont tissés d'or et de rêves, {name}, âgé(e) de {age} ans, découvrit {topic} flottant parmi les châteaux célestes.",
+        "Au-dessus des tempêtes où naissent les arc-en-ciel, {name}, {age} ans, rencontra {topic} dans des palais construits avec la lumière du soleil couchant.",
+        "Entre les étoiles et la terre, dans un monde de vapeur dorée, {name}, {age} années d'émerveillement, trouva {topic} dansant avec les vents d'altitude."
+      ],
+      "segments": [
+        "Glissant sur des toboggans de rayons de lune, {name} voyagea {tone} à travers des cités de nuages où {topic} brillait comme des lanternes célestes.",
+        "Un sage dragon fait de brume et de sagesse anciennes enseigna à {name} que {topic} est le souffle qui donne vie aux rêves les plus beaux.",
+        "Dans des jardins suspendus où poussent les fleurs de l'espoir, {name} découvrit {tone} comment {topic} nourrit les graines de bonheur plantées dans chaque cœur.",
+        "À travers des bibliothèques de nuages où les histoires s'écrivent dans le ciel, {name} lut des contes où {topic} était toujours le héros invisible mais essentiel.",
+        "Un orchestre d'oiseaux cosmiques joua pour {name} {tone} des mélodies où {topic} résonnait comme la note la plus pure de l'univers.",
+        "Parmi des fontaines de lumière liquide qui guérissent les chagrins, {name} comprit que {topic} coule comme une rivière de paix à travers tous les mondes."
+      ],
+      "closing": [
+        "Redescendant vers la terre sur un tapis de nuages roses, {name} porta {topic} dans son cœur comme un trésor qui illuminerait tous ses jours futurs.",
+        "Le royaume doré agita ses bannières de lumière en guise d'au revoir, promettant que {topic} serait toujours son étoile guide dans l'océan du ciel.",
+        "Dans son lit douillet, {name} sentit {topic} briller doucement dans ses rêves, transformant la nuit en un palais de merveilles dorées."
+      ],
+      "breathing": "Respire la lumière dorée pendant 4, retiens l'éclat céleste pendant 3, expire la paix comme une brise dorée pendant 6. Sens ton cœur devenir un petit soleil.",
+      "moral": "Nous sommes tous des architectes de châteaux dans les nuages de nos rêves. Quand nous construisons avec {topic} comme fondation, même les tempêtes deviennent des occasions de voir des arc-en-ciel plus beaux.",
+      "tone_map": {
+        "Doux": "léger comme la caresse des nuages matinaux",
+        "Aventurier": "audacieux comme les explorateurs du ciel",
+        "Drôle": "espiègle comme les nuages qui font des grimaces",
+        "Magique": "scintillant de poussière d'étoile dorée",
+        "Apaisant": "serein comme un coucher de soleil éternel"
+      },
+      "
